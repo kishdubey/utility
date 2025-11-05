@@ -1,0 +1,5 @@
+pypdf>=3.17.0
+yt-dlp>=2023.12.30
+click>=8.1.7
+colorama>=0.4.6
+tqdm>=4.66.0
